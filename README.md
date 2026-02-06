@@ -29,6 +29,8 @@ The ACRE contract (`ArcEscrow.sol`) manages the state of jobs and funds:
 - ARC Testnet Account (USDC for gas)
 
 ### Build
+Deployed at: `0x82abDA33571d620216DD563862c32aAf86103901` (Verified on ArcScan)
+
 ```bash
 forge build
 ```
